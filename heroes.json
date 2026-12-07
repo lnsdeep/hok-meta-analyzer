@@ -358,10 +358,10 @@
         "recommended_lane": "Mid Lane",
         "image_url": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/gqPEOybC.png",
         "hero_page_url": "https://camp.honorofkings.com/h5/app/index.html#/hero-detail?heroId=127",
-        "popularity": "N/A",
-        "win_rate": "0.00%",
-        "pick_rate": "0.00%",
-        "ban_rate": "0.00%"
+        "popularity": "B",
+        "win_rate": "50.35%",
+        "pick_rate": "0.84%",
+        "ban_rate": "0.04%"
     },
     {
         "id": 128,
@@ -371,10 +371,10 @@
         "recommended_lane": "Clash Lane",
         "image_url": "https://camp.honorofkings.com/camp/admin/default/6IY77h7c.png",
         "hero_page_url": "https://camp.honorofkings.com/h5/app/index.html#/hero-detail?heroId=128",
-        "popularity": "N/A",
-        "win_rate": "0.00%",
-        "pick_rate": "0.00%",
-        "ban_rate": "0.00%"
+        "popularity": "C",
+        "win_rate": "53.27%",
+        "pick_rate": "0.46%",
+        "ban_rate": "0.04%"
     },
     {
         "id": 129,
@@ -397,10 +397,10 @@
         "recommended_lane": "Jungling",
         "image_url": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/jgvSlz3u.png",
         "hero_page_url": "https://camp.honorofkings.com/h5/app/index.html#/hero-detail?heroId=130",
-        "popularity": "N/A",
-        "win_rate": "0.00%",
-        "pick_rate": "0.00%",
-        "ban_rate": "0.00%"
+        "popularity": "B",
+        "win_rate": "48.98%",
+        "pick_rate": "0.80%",
+        "ban_rate": "0.27%"
     },
     {
         "id": 131,
@@ -410,10 +410,10 @@
         "recommended_lane": "Jungling",
         "image_url": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/k3w1wjDA.png",
         "hero_page_url": "https://camp.honorofkings.com/h5/app/index.html#/hero-detail?heroId=131",
-        "popularity": "N/A",
-        "win_rate": "0.00%",
-        "pick_rate": "0.00%",
-        "ban_rate": "0.00%"
+        "popularity": "B",
+        "win_rate": "52.46%",
+        "pick_rate": "0.61%",
+        "ban_rate": "0.20%"
     },
     {
         "id": 170,
@@ -423,10 +423,10 @@
         "recommended_lane": "Jungling",
         "image_url": "https://camp.honorofkings.com/social/game/src/image_hero_head_128*128/argPlTxR.png",
         "hero_page_url": "https://camp.honorofkings.com/h5/app/index.html#/hero-detail?heroId=170",
-        "popularity": "N/A",
-        "win_rate": "0.00%",
-        "pick_rate": "0.00%",
-        "ban_rate": "0.00%"
+        "popularity": "C",
+        "win_rate": "50.09%",
+        "pick_rate": "0.25%",
+        "ban_rate": "0.03%"
     },
     {
         "id": 132,
